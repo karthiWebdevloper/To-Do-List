@@ -1,0 +1,22 @@
+.todo-item {
+  background: white;
+  margin-bottom: 10px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.todo-item button {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+button:hover {
+  color: red; 
+}
+.app-container.dark .todo-item {
+  background: black;
+  color:white;
+}
+
+

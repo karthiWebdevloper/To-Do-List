@@ -1,0 +1,10 @@
+.header {
+  background-color: green;
+  padding: 10px;
+  color: white;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
